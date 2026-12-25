@@ -1,0 +1,239 @@
+/* Layar menengah mulai 640px: tambah kolom dan ruang konten. */
+@media (min-width: 640px) {
+  .container {
+    padding-inline: var(--space-lg);
+  }
+
+
+  .desktop-only-btn {
+    display: inline-flex;
+  }
+
+  .hero__sticker-calc {
+    display: block;
+  }
+
+  .hero__featured-card {
+    position: absolute;
+    bottom: 2.5rem;
+    right: 2.5rem;
+    margin-top: 0;
+  }
+
+  .hero__tagline-mono {
+    display: flex;
+  }
+
+  .product-grid,
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .photo-preview-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .form-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .condition-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pdp-title-row {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .footer-full__bottom,
+  .footer-auth__inner {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .sell-form-card {
+    padding: 2rem;
+  }
+
+  .auth-dialog {
+    padding: 2rem;
+  }
+}
+
+/* Layar tablet mulai 768px: tampilkan navigasi dan tata letak desktop. */
+@media (min-width: 768px) {
+  body.has-bottom-nav {
+    padding-bottom: 0;
+  }
+
+  .mobile-bottom-nav,
+  .mobile-search-bar,
+  .pdp-mobile-bar {
+    display: none;
+  }
+
+  .header-search {
+    display: block;
+  }
+
+  .header-nav {
+    display: flex;
+  }
+
+  .hero {
+    padding: 3rem 0 4.5rem;
+  }
+
+  .hero__pink-circle {
+    right: -4rem;
+    width: 34rem;
+    height: 34rem;
+  }
+
+  .hero__title--stroke {
+    -webkit-text-stroke: 3px var(--color-dark);
+  }
+
+  .hero__sticker-book {
+    display: flex;
+  }
+
+  .hero__sticker-bulb {
+    display: flex;
+  }
+
+  .hero__bottom {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 3.5rem;
+  }
+
+  .catalog-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .metrics-grid,
+  .tips-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .profile-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .inventory-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .sell-sticker {
+    display: flex;
+  }
+
+  .footer-landing__inner {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .footer-full__grid {
+    grid-template-columns: 5fr 3fr 4fr;
+  }
+
+  .auth-bg-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .toast {
+    bottom: 1.75rem;
+  }
+}
+
+/* Layar lebar mulai 1024px: gunakan kolom tambahan dan sidebar. */
+@media (min-width: 1024px) {
+  .hero {
+    padding: 3.5rem 0 6rem;
+  }
+
+  .hero__pink-circle {
+    width: 42rem;
+    height: 42rem;
+  }
+
+  .hero__sticker-book {
+    right: 12rem;
+  }
+
+  .hero__sticker-bulb {
+    top: 16rem;
+    right: 9rem;
+  }
+
+  .hero__sticker-fee {
+    display: flex;
+  }
+
+  .product-grid,
+  .related-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .pdp-grid {
+    grid-template-columns: 7fr 5fr;
+  }
+
+  .condition-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .dashboard-sidebar {
+    display: flex;
+  }
+
+  .dashboard-main {
+    padding-left: var(--sidebar-width);
+  }
+
+  .dashboard-topbar {
+    padding-inline: 2rem;
+  }
+
+  .dashboard-content {
+    padding: 1.5rem 2rem 3rem;
+  }
+
+  .listing-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .listing-card__actions {
+    border-top: 0;
+    padding-top: 0;
+    justify-content: flex-end;
+    flex-shrink: 0;
+  }
+}
+
+/* Ponsel kecil hingga 390px: rapikan judul dan tombol aksi. */
+@media (max-width: 390px) {
+  .pdp-actions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__title {
+    font-size: 3.1rem;
+  }
+
+  .brand__sub {
+    display: none;
+  }
+}

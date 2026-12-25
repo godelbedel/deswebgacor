@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jual Barang Preloved – RE:CAMPUS UNJ</title>
+  <meta name="description" content="Pasang iklan barang preloved UNJ dalam 2 menit di RE:CAMPUS. Gratis 100%, tanpa biaya admin, COD aman di Kampus A UNJ, Rawamangun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..700,0..1,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="theme-surface has-bottom-nav">
+  <aside class="announcement-bar announcement-bar--lime" aria-label="Informasi platform">
+    <div class="container announcement-bar__inner">
+      <p class="announcement-bar__left">
+        <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+        <span>Platform Preloved Mahasiswa UNJ • Transaksi COD Aman Bebas Biaya Admin</span>
+      </p>
+      <div class="announcement-bar__badges">
+        <span class="announcement-badge announcement-badge--blue">
+          <span class="material-symbols-outlined" aria-hidden="true">verified</span>Verifikasi KTM
+        </span>
+        <span class="announcement-badge announcement-badge--white">
+          <span class="material-symbols-outlined" aria-hidden="true">handshake</span>Nego Langsung
+        </span>
+      </div>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__icon brand__icon--round" aria-hidden="true">
+          <span class="material-symbols-outlined">sync</span>
+        </span>
+        <span class="brand__name">RE:CAMPUS</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a class="header-nav__link" href="index.html">Jelajah</a>
+        <a class="header-nav__link" href="produk.html">Katalog</a>
+        <a class="header-nav__link" href="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="header-search">
+        <span class="material-symbols-outlined header-search__icon" aria-hidden="true">search</span>
+        <input class="header-search__input" type="search" placeholder="Cari buku kuliah, jas lab, gadget kampus..." aria-label="Cari produk" />
+      </div>
+
+      <div class="header-actions">
+        <a class="btn btn--dark-lime btn--sm" href="jual.html" aria-current="page">
+          <span class="material-symbols-outlined" aria-hidden="true">add</span>
+          <span>Jual Barang</span>
+        </a>
+        <a class="avatar-btn" href="dashboard.html" aria-label="Dashboard Mahasiswa">
+          <span class="avatar-btn__inner">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container container--form sell-page">
+    <section class="sell-banner">
+      <span class="sell-banner__pill">
+        <span class="material-symbols-outlined" aria-hidden="true">star</span>
+        <span>★ JUAL SANTAI MAHASISWA ★</span>
+        <span class="material-symbols-outlined" aria-hidden="true">star</span>
+      </span>
+
+      <h1 class="sell-banner__title">
+        Bikin Barang Nganggur <span class="sell-banner__highlight">Jadi Duit Jajan</span>
+      </h1>
+
+      <p class="sell-banner__sub">
+        Cuma 2 menit isi form, barangmu langsung mejeng di feed Kampus A UNJ Rawamangun. Transaksi beres, dompet tebel!
+      </p>
+
+      <span class="sell-sticker sell-sticker--left" aria-hidden="true">
+        <span class="material-symbols-outlined">local_fire_department</span>Cepat Laku!
+      </span>
+      <span class="sell-sticker sell-sticker--right" aria-hidden="true">
+        <span class="material-symbols-outlined">verified_user</span>100% Anti Scam
+      </span>
+    </section>
+
+    <section class="sell-form-card" aria-label="Form jual barang">
+      <form class="sell-form" id="sellItemForm">
+        <!-- Section 1: Upload Foto -->
+        <fieldset class="u-border-3531">
+          <legend class="section-heading u-width-8588">
+            <span class="section-heading__left">
+              <span class="section-num">1</span>
+              <span>Foto Barang Preloved</span>
+            </span>
+            <span class="meta-chip meta-chip--lavender">Maks. 5 Foto</span>
+          </legend>
+
+          <div class="dropzone" id="dropzoneBox">
+            <label class="sr-only" for="fileInput">Pilih foto barang</label>
+            <input class="dropzone__input" id="fileInput" type="file" accept="image/*" multiple />
+            <span class="dropzone__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">add_a_photo</span>
+            </span>
+            <p class="u-fontfamily-5ae9">Tarik foto kesini atau <span class="u-color-33c5">Klik untuk Browse</span></p>
+            <p class="field__hint">Format JPG, PNG, WEBP (Maksimal 5MB per foto)</p>
+          </div>
+
+          <div class="photo-preview-grid" id="photoPreviewGrid">
+            <div class="photo-slot">
+              <img src="img/foto-utama-barang-tampak-depan.jpg" alt="Foto utama barang tampak depan" />
+              <div class="photo-slot__top">
+                <span class="photo-slot__label">Foto Utama</span>
+                <button class="photo-slot__remove" type="button" aria-label="Hapus foto utama">
+                  <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                </button>
+              </div>
+              <span class="photo-slot__caption">Tampak Depan</span>
+            </div>
+
+            <div class="photo-slot">
+              <img src="img/foto-detail-tombol-dan-kabel.jpg" alt="Foto detail tombol dan kabel" />
+              <div class="photo-slot__top">
+                <button class="photo-slot__remove" type="button" aria-label="Hapus foto kedua">
+                  <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                </button>
+              </div>
+              <span class="photo-slot__caption">Tombol &amp; Kabel</span>
+            </div>
+
+            <div class="photo-slot photo-slot--empty" role="button" tabindex="0">
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+              <span>Foto 3</span>
+            </div>
+
+            <div class="photo-slot photo-slot--empty" role="button" tabindex="0">
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+              <span>Foto 4</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <hr class="form-divider" />
+
+        <!-- Section 2: Detail & Identitas Barang -->
+        <fieldset class="sell-form u-border-ac2d">
+          <legend class="section-heading u-width-8588">
+            <span class="section-heading__left">
+              <span class="section-num">2</span>
+              <span>Detail &amp; Identitas Barang</span>
+            </span>
+          </legend>
+
+          <div class="field">
+            <div class="field__row">
+              <label class="field__label" for="itemName">Judul Listing Barang *</label>
+              <span class="field__hint">Contoh: Merek, Seri, Ukuran</span>
+            </div>
+            <input class="input-control" id="itemName" type="text" placeholder="Contoh: Kipas Angin Meja Krisbow 12 Inch / Jas Lab FMIPA Size M" required />
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label class="field__label" for="category">Kategori Kampus *</label>
+              <div class="select-wrap">
+                <select class="select-control" id="category" required>
+                  <option value="" disabled selected>Pilih Kategori Barang</option>
+                  <option value="buku">📚 Buku &amp; Modul Kuliah</option>
+                  <option value="perabotan">🛋️ Perabotan Kos &amp; Dapur</option>
+                  <option value="elektronik">⚡ Elektronik &amp; Gadget</option>
+                  <option value="fashion">👕 Fashion, Jaket &amp; Sepatu</option>
+                  <option value="lab">🔬 Alat Praktikum &amp; Jas Lab</option>
+                  <option value="hobi">🎨 Seni, Musik &amp; Hobi</option>
+                </select>
+                <span class="material-symbols-outlined select-wrap__icon" aria-hidden="true">expand_more</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="faculty">Fakultas / Asal Seller *</label>
+              <div class="select-wrap">
+                <select class="select-control" id="faculty" required>
+                  <option value="" disabled selected>Pilih Fakultas</option>
+                  <option value="ft">Fakultas Teknik (FT)</option>
+                  <option value="fmipa">Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA)</option>
+                  <option value="fe">Fakultas Ekonomi (FE)</option>
+                  <option value="fip">Fakultas Ilmu Pendidikan (FIP)</option>
+                  <option value="fbs">Fakultas Bahasa dan Seni (FBS)</option>
+                  <option value="fis">Fakultas Ilmu Sosial (FIS)</option>
+                  <option value="fik">Fakultas Ilmu Keolahragaan (FIK)</option>
+                  <option value="fpsi">Fakultas Pendidikan Psikologi (FPsi)</option>
+                  <option value="lainnya">Lainnya / Umum</option>
+                </select>
+                <span class="material-symbols-outlined select-wrap__icon" aria-hidden="true">expand_more</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field__label">Kondisi Fisik Barang *</span>
+            <div class="condition-grid">
+              <label class="condition-chip">
+                <input class="sr-only" type="radio" name="condition" value="brand_new" />
+                <span class="condition-chip__box">
+                  <strong class="condition-chip__title">Brand New</strong>
+                  <span class="condition-chip__sub">100% Segel</span>
+                </span>
+              </label>
+              <label class="condition-chip">
+                <input class="sr-only" type="radio" name="condition" value="like_new" checked />
+                <span class="condition-chip__box">
+                  <strong class="condition-chip__title">95% Like New</strong>
+                  <span class="condition-chip__sub">Mulus Bersih</span>
+                </span>
+              </label>
+              <label class="condition-chip">
+                <input class="sr-only" type="radio" name="condition" value="barely_used" />
+                <span class="condition-chip__box">
+                  <strong class="condition-chip__title">Barely Used</strong>
+                  <span class="condition-chip__sub">Jarang Dipakai</span>
+                </span>
+              </label>
+              <label class="condition-chip">
+                <input class="sr-only" type="radio" name="condition" value="pencil_notes" />
+                <span class="condition-chip__box">
+                  <strong class="condition-chip__title">Coretan Halus</strong>
+                  <span class="condition-chip__sub">Pencil Notes Only</span>
+                </span>
+              </label>
+              <label class="condition-chip">
+                <input class="sr-only" type="radio" name="condition" value="minus_ringan" />
+                <span class="condition-chip__box">
+                  <strong class="condition-chip__title">Minus Ringan</strong>
+                  <span class="condition-chip__sub">Wajar Pemakaian</span>
+                </span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <hr class="form-divider" />
+
+        <!-- Section 3: Harga & Jalur Transaksi -->
+        <fieldset class="sell-form u-border-ac2d">
+          <legend class="section-heading u-width-8588">
+            <span class="section-heading__left">
+              <span class="section-num">3</span>
+              <span>Harga &amp; Jalur Transaksi</span>
+            </span>
+          </legend>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label class="field__label" for="priceInput">Harga Jual (Rp) *</label>
+              <div class="input-prefix-wrap">
+                <span class="input-prefix">Rp</span>
+                <input class="input-control input-control--rp tabular-nums" id="priceInput" type="number" min="1000" value="85000" placeholder="85.000" required />
+              </div>
+              <label class="checkbox-row" for="negoCheck">
+                <input type="checkbox" id="negoCheck" checked />
+                <span>Bisa Nego Alus (Mahasiswa Friendly)</span>
+              </label>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="whatsappNumber">Nomor WhatsApp Aktif *</label>
+              <div class="input-prefix-wrap">
+                <span class="input-prefix">+62</span>
+                <input class="input-control input-control--phone tabular-nums" id="whatsappNumber" type="tel" value="81234567890" placeholder="81234567890" required />
+              </div>
+              <p class="field__hint">Hanya dibagikan ke mahasiswa terverifikasi KTM.</p>
+            </div>
+          </div>
+
+          <div class="barter-card">
+            <div class="barter-card__info">
+              <span class="icon-circle icon-circle--blue u-borderradius-5e44" aria-hidden="true">
+                <span class="material-symbols-outlined">swap_horiz</span>
+              </span>
+              <div>
+                <div class="chip-row">
+                  <span class="field__label">Bisa Barter / Tukar Tambah Antar Semester</span>
+                  <span class="meta-chip meta-chip--lime">Open to Trade</span>
+                </div>
+                <p class="field__hint">Centang jika kamu bersedia menukar barang ini dengan buku, modul, atau gadget lain dari teman kampus sesama mahasiswa.</p>
+              </div>
+            </div>
+            <label class="toggle-switch" for="barterToggle" aria-label="Aktifkan opsi barter">
+              <input type="checkbox" id="barterToggle" checked />
+              <span class="toggle-switch__track"></span>
+            </label>
+          </div>
+
+          <div class="field">
+            <div class="field__row">
+              <label class="field__label" for="codLocationSelect">Titik Ketemu COD Kampus Bebas Ongkir *</label>
+              <span class="field__hint u-color-f3ea">Zona Kampus Bebas Biaya</span>
+            </div>
+            <div class="select-wrap">
+              <select class="select-control" id="codLocationSelect" required>
+                <option value="" disabled>Pilih Titik Ketemu Kampus A UNJ</option>
+                <option value="plaza_unj" selected>📍 Plaza UNJ (Paling Ramai &amp; Aman)</option>
+                <option value="perpus_dewi_sartika">📚 Perpustakaan Pusat UNJ </option>
+                <option value="kantin_ft">🏛️ Kantik Blok M UNJ UNJ </option>
+                <option value="gedung_rak_khd">🏢 Gedung RA Kartini / Ki Hajar Dewantara</option>
+                <option value="taman_pancasila">🌳 Taman Pancasila / Lapangan UNJ</option>
+                <option value="area_rawamangun">🏠 Area Kosan Rawamangun, Pemuda &amp; Velodrome</option>
+              </select>
+              <span class="material-symbols-outlined select-wrap__icon" aria-hidden="true">expand_more</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <hr class="form-divider" />
+
+        <!-- Section 4: Deskripsi -->
+        <fieldset class="field u-border-3531">
+          <legend class="section-heading u-width-8588">
+            <span class="section-heading__left">
+              <span class="section-num">4</span>
+              <span>Deskripsi &amp; Catatan Jujur</span>
+            </span>
+          </legend>
+          <label class="field__label" for="itemDescription">Deskripsi dan catatan jujur</label>
+          <textarea class="textarea-control" id="itemDescription" rows="4" placeholder="Ceritain minus atau bonus barangmu dengan jujur biar cepat laku! Contoh: Pembelian awal semester lalu, angin kencang no minus, dus masih ada, jual santai karena mau wisuda &amp; pindah kosan dari Rawamangun."></textarea>
+          <div class="field__row">
+            <span class="field__hint">Tips: Penjual jujur dengan deskripsi jelas rata-rata laku dalam 24 jam.</span>
+            <span class="field__hint">Min. 30 karakter</span>
+          </div>
+        </fieldset>
+
+        <div class="card-brutal card-brutal--soft safety-box__row">
+          <span class="icon-circle icon-circle--lime u-borderradius-2403" aria-hidden="true">
+            <span class="material-symbols-outlined">verified_user</span>
+          </span>
+          <div>
+            <span class="field__label">Keamanan Transaksi COD Mahasiswa</span>
+            <p class="field__hint">Selalu buat janji temu di area publik Kampus A UNJ yang ramai pada jam operasional (Plaza UNJ, Perpus Dewi Sartika, Kantik Blok M UNJ , atau Selasar Gedung RA Kartini / Ki Hajar Dewantara). Cek kelayakan barang bersama sebelum bayar.</p>
+          </div>
+        </div>
+
+        <button class="btn btn--lime-bright btn--lg btn--block" type="submit">
+          <span>🚀 Pasang Iklan Sekarang</span>
+          <span class="meta-chip u-background-79dd">Gratis 100%</span>
+        </button>
+
+        <p class="field__hint u-textalign-539b">
+          Dengan menekan tombol di atas, kamu menyetujui <a href="index.html" class="u-color-ea62">Pedoman Komunitas &amp; Kode Etik Mahasiswa RE:CAMPUS</a>.
+        </p>
+      </form>
+    </section>
+
+    <section class="tips-grid" aria-label="Keunggulan jual di RE:CAMPUS">
+      <article class="tip-card">
+        <span class="icon-circle icon-circle--blue" aria-hidden="true">
+          <span class="material-symbols-outlined">bolt</span>
+        </span>
+        <div>
+          <span class="field__label">Langsung Tayang</span>
+          <p class="field__hint">Listing aktif dalam 5 detik tanpa moderasi antre.</p>
+        </div>
+      </article>
+      <article class="tip-card">
+        <span class="icon-circle icon-circle--pink" aria-hidden="true">
+          <span class="material-symbols-outlined">chat</span>
+        </span>
+        <div>
+          <span class="field__label">WhatsApp Direct</span>
+          <p class="field__hint">Pembeli kontak langsung ke WA kamu tanpa perantara.</p>
+        </div>
+      </article>
+      <article class="tip-card">
+        <span class="icon-circle icon-circle--lime" aria-hidden="true">
+          <span class="material-symbols-outlined">money_off</span>
+        </span>
+        <div>
+          <span class="field__label">Bebas Potongan</span>
+          <p class="field__hint">Semua nominal hasil jualan 100% masuk kantongmu.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer-full">
+    <div class="container">
+      <div class="footer-full__bottom u-paddingtop-0138">
+        <p>© 2026 RE:CAMPUS UNJ. Hak cipta dilindungi undang-undang.</p>
+        <div class="chip-row">
+          <a href="index.html">Katalog Preloved</a>
+          <a href="produk.html">Panduan COD Aman</a>
+          <a href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" aria-label="Navigasi bawah mobile">
+    <a class="mobile-bottom-nav__link" href="index.html">
+      <span class="material-symbols-outlined" aria-hidden="true">storefront</span>
+      <span>Beranda</span>
+    </a>
+    <a class="mobile-bottom-nav__link is-active" href="jual.html">
+      <span class="material-symbols-outlined" aria-hidden="true">add_circle</span>
+      <span>Jual</span>
+    </a>
+    <a class="mobile-bottom-nav__link" href="dashboard.html">
+      <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+      <span>Profil</span>
+    </a>
+  </nav>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

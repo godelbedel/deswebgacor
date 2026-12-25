@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Akun – RE:CAMPUS UNJ</title>
+  <meta name="description" content="Daftar akun mahasiswa UNJ di RE:CAMPUS menggunakan email resmi @mhs.unj.ac.id / @unj.ac.id untuk transaksi COD aman." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..700,0..1,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="theme-surface">
+  <header class="site-header">
+    <div class="container container--auth site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__sticker">RE:CAMPUS</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a class="header-nav__link" href="index.html">Jelajah</a>
+        <a class="header-nav__link" href="produk.html">Katalog</a>
+        <a class="header-nav__link" href="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--white btn--rect btn--sm" href="login.html">Masuk / Daftar</a>
+        <a class="btn btn--lime-bright btn--rect btn--sm desktop-only-btn" href="jual.html">
+          <span class="material-symbols-outlined" aria-hidden="true">add_circle</span>
+          <span>Jual Barang</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-page-wrap">
+    <!-- Blurred Marketplace Context Background -->
+    <div class="auth-bg-grid" aria-hidden="true">
+      <div class="auth-bg-card">
+        <div class="auth-bg-card__thumb"><span class="material-symbols-outlined">menu_book</span></div>
+        <strong>Kalkulus Thomas Ed. 14</strong>
+        <span>Rp 85.000</span>
+      </div>
+      <div class="auth-bg-card">
+        <div class="auth-bg-card__thumb"><span class="material-symbols-outlined">draw</span></div>
+        <strong>Drawing Tablet Deco 01</strong>
+        <span>Rp 290.000</span>
+      </div>
+      <div class="auth-bg-card">
+        <div class="auth-bg-card__thumb"><span class="material-symbols-outlined">keyboard</span></div>
+        <strong>Keychron K2 V2 Hot-swap</strong>
+        <span>Rp 550.000</span>
+      </div>
+      <div class="auth-bg-card">
+        <div class="auth-bg-card__thumb"><span class="material-symbols-outlined">sports_esports</span></div>
+        <strong>Stik PS4 DualShock Ori</strong>
+        <span>Rp 210.000</span>
+      </div>
+    </div>
+
+    <section class="auth-dialog" data-auth-scope aria-labelledby="register-heading">
+      <div class="auth-dialog__top">
+        <span class="auth-badge-sticker">
+          <span class="material-symbols-outlined" aria-hidden="true">school</span>
+          <span>VERIFIKASI MAHASISWA AKTIF</span>
+        </span>
+        <a class="close-btn" href="index.html" aria-label="Tutup Dialog">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </a>
+      </div>
+
+      <div class="auth-title-row">
+        <h1 class="auth-title" id="register-heading">Akses RE:CAMPUS</h1>
+        <span class="auth-p2p-tag">P2P COD</span>
+      </div>
+      <p class="product-card__desc">Bursa preloved jujur khusus kawan satu almamater. Aman terkurasi, anti-penipuan luar kampus.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="Mode Akun">
+        <button class="auth-tab is-active" type="button" role="tab" aria-selected="true" data-auth-tab="register">
+          <span class="material-symbols-outlined" aria-hidden="true">how_to_reg</span>
+          <span>Daftar Akun</span>
+        </button>
+        <button class="auth-tab" type="button" role="tab" aria-selected="false" data-auth-tab="login">
+          <span class="material-symbols-outlined" aria-hidden="true">login</span>
+          <span>Masuk</span>
+        </button>
+      </div>
+
+      <!-- Panel: Register (Active) -->
+      <div class="auth-panel is-active" data-auth-panel="register" role="tabpanel">
+        <form class="sell-form u-gap-11e6" data-auth-form="register">
+          <div class="field">
+            <div class="field__row">
+              <label class="field__label" for="r-reg-email">Email Kampus Resmi *</label>
+              <span class="field__hint u-color-c7e3">Wajib @unj.ac.id</span>
+            </div>
+            <input class="input-control" id="r-reg-email" type="email" placeholder="nama@mhs.unj.ac.id" required />
+            <p class="field__hint">Verifikasi KTM otomatis dikirimkan ke kotak masuk email @unj.ac.id.</p>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label class="field__label" for="r-reg-name">Nama *</label>
+              <input class="input-control" id="r-reg-name" type="text" placeholder="Arya (FT PTIK '22)" required />
+            </div>
+            <div class="field">
+              <label class="field__label" for="r-reg-faculty">Fakultas *</label>
+              <div class="select-wrap">
+                <select class="select-control" id="r-reg-faculty" required>
+                  <option value="" disabled selected>Pilih Fakultas...</option>
+                  <option value="FT">Fakultas Teknik (FT)</option>
+                  <option value="FMIPA">Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA)</option>
+                  <option value="FE">Fakultas Ekonomi (FE)</option>
+                  <option value="FIP">Fakultas Ilmu Pendidikan (FIP)</option>
+                  <option value="FBS">Fakultas Bahasa dan Seni (FBS)</option>
+                  <option value="FIS">Fakultas Ilmu Sosial (FIS)</option>
+                  <option value="FIK">Fakultas Ilmu Keolahragaan (FIK)</option>
+                  <option value="FPsi">Fakultas Pendidikan Psikologi (FPsi)</option>
+                </select>
+                <span class="material-symbols-outlined select-wrap__icon" aria-hidden="true">expand_more</span>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="r-reg-phone">Nomor WhatsApp (Koordinasi COD) *</label>
+            <div class="phone-row">
+              <span class="phone-code">🇮🇩 +62</span>
+              <input class="input-control" id="r-reg-phone" type="tel" placeholder="812-3456-7890" required />
+            </div>
+            <p class="field__hint">Nomor hanya dibagikan ke partner barter saat status COD disepakati.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="r-reg-pwd">Kata Sandi Baru *</label>
+            <div class="input-prefix-wrap">
+              <input class="input-control" id="r-reg-pwd" type="password" minlength="8" placeholder="Minimal 8 karakter unik" required />
+              <button class="input-suffix-icon" type="button" data-toggle-password="r-reg-pwd" aria-label="Tampilkan sandi">
+                <span class="material-symbols-outlined" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+          <label class="checkbox-row" for="register-terms">
+            <input type="checkbox" id="register-terms" required />
+            <span>Saya menyetujui kode etik kampus RE:CAMPUS: anti-barang selundupan/ilegal &amp; komitmen hadir tepat waktu saat janji COD.</span>
+          </label>
+          <button class="btn btn--lime-bright btn--lg btn--block" type="submit">
+            <span class="material-symbols-outlined" aria-hidden="true">rocket_launch</span>
+            <span>Buat Akun Mahasiswa</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Panel: Login -->
+      <div class="auth-panel" data-auth-panel="login" role="tabpanel">
+        <form class="sell-form u-gap-bc66" data-auth-form="login">
+          <div class="field">
+            <label class="field__label" for="r-login-email">Email Kampus Terdaftar</label>
+            <input class="input-control" id="r-login-email" type="email" placeholder="nama@mhs.unj.ac.id" required />
+          </div>
+          <div class="field">
+            <div class="field__row">
+              <label class="field__label" for="r-login-pwd">Kata Sandi</label>
+              <button type="button" class="field__hint u-background-8ec5" data-forgot-password>Lupa Sandi?</button>
+            </div>
+            <div class="input-prefix-wrap">
+              <input class="input-control" id="r-login-pwd" type="password" placeholder="••••••••••••" required />
+              <button class="input-suffix-icon" type="button" data-toggle-password="r-login-pwd" aria-label="Tampilkan sandi login">
+                <span class="material-symbols-outlined" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+          <button class="btn btn--blue-alt btn--lg btn--block" type="submit">
+            <span class="material-symbols-outlined" aria-hidden="true">key</span>
+            <span>Masuk ke Feed Kampus</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="auth-divider"><span>ATAU AKSES CEPAT</span></div>
+
+      <button class="btn btn--white btn--rect btn--block" type="button" data-google-sso>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24">
+          <path d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.66v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.15z" fill="#4285F4"></path>
+          <path d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z" fill="#34A853"></path>
+          <path d="M5.28 14.27a7.17 7.17 0 0 1 0-4.54V6.58H1.25a11.97 11.97 0 0 0 0 10.84l4.03-3.15z" fill="#FBBC05"></path>
+          <path d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" fill="#EA4335"></path>
+        </svg>
+        <span>Masuk dengan Google Workspace UNJ</span>
+      </button>
+
+      <div class="auth-trust">
+        <span class="material-symbols-outlined u-color-e71a" aria-hidden="true">verified</span>
+        <p><strong>Bebas Calo &amp; Spammer:</strong> Setiap akun terikat dengan Nomor Induk Mahasiswa aktif untuk keamanan transaksi COD.</p>
+      </div>
+
+      <div class="auth-inline-toast" role="status">
+        <span class="u-display-5bce">
+          <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+          <span data-toast-text></span>
+        </span>
+        <button type="button" data-auth-close-toast aria-label="Tutup notifikasi" class="u-background-ce23">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-auth">
+    <div class="container container--auth footer-auth__inner">
+      <p>© 2026 RE:CAMPUS UNJ. Kampus A Rawamangun, Jakarta Timur. Aman, Dekat, Transparan.</p>
+      <div class="chip-row">
+        <span class="meta-chip meta-chip--pink">COD Aman di UNJ</span>
+        <a href="index.html">Kategori</a>
+        <a href="produk.html">Zona Aman</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
